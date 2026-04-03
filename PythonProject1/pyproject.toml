@@ -1,0 +1,13 @@
+[project]
+name = "pythonproject1"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "allure-pytest>=2.15.3",
+    "allure-python-commons>=2.15.3",
+    "pytest>=9.0.2",
+    "selenium>=4.41.0",
+    "selenium-page-factory>=2.7",
+    "webdriver-manager>=4.0.2",
+]
